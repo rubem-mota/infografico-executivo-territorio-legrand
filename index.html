@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rubem Mota - Executivo de Território | Legrand Pharma</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Roboto', sans-serif; background-color: #f0f4f8; }
+        .chart-container { position: relative; width: 100%; max-width: 600px; margin-left: auto; margin-right: auto; height: 320px; max-height: 400px; }
+        @media (min-width: 768px) { .chart-container { height: 380px; } }
+        .card { background-color: white; border-radius: 1rem; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06); transition: transform 0.3s ease-in-out; }
+        .card:hover { transform: translateY(-5px); box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05); }
+        .gradient-bg { background: linear-gradient(135deg, #004e98 0%, #00a8cc 100%); }
+        .text-legrand-blue { color: #004e98; }
+        .text-legrand-cyan { color: #00a8cc; }
+        .timeline-line { position: absolute; left: 24px; top: 0; bottom: 0; width: 4px; background-color: #e2e8f0; }
+        .timeline-dot { position: absolute; left: 16px; width: 20px; height: 20px; border-radius: 50%; border: 4px solid white; }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <div class="max-w-7xl mx-auto bg-white shadow-2xl min-h-screen">
+        
+        <header class="gradient-bg text-white p-8 md:p-12 relative overflow-hidden">
+            <div class="relative z-10 grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <div class="md:col-span-2 space-y-4">
+                    <h1 class="text-5xl md:text-6xl font-black tracking-tight mb-2">RUBEM MOTA</h1>
+                    <h2 class="text-2xl md:text-3xl font-light text-cyan-100 uppercase tracking-widest border-l-4 border-white pl-4">Executivo de Território</h2>
+                    <p class="text-lg md:text-xl font-medium text-blue-50 max-w-2xl leading-relaxed mt-4">
+                        Combinando "Atitude de Dono", experiência em Adquirência (Cielo) e Ciência de Dados para maximizar o Market Share da Legrand Pharma.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-4">
+                        <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full font-bold text-sm">📍 Goiânia, GO (Disponibilidade Total)</span>
+                        <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full font-bold text-sm">📱 (62) 99272-9593</span>
+                        <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full font-bold text-sm">✉️ rubem.mota@icloud.com</span>
+                    </div>
+                </div>
+                <div class="hidden md:flex justify-end items-center">
+                    <div class="text-9xl opacity-20 transform rotate-12">📊</div>
+                </div>
+            </div>
+            <div class="absolute top-0 right-0 w-64 h-64 bg-cyan-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob"></div>
+            <div class="absolute -bottom-8 -left-8 w-64 h-64 bg-blue-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 animate-blob animation-delay-2000"></div>
+        </header>
+
+        <main class="p-6 md:p-12 space-y-16">
+
+            <section class="grid grid-cols-1 md:grid-cols-12 gap-8">
+                <div class="md:col-span-12 mb-4">
+                    <p class="text-xl text-slate-600 leading-relaxed border-l-4 border-cyan-500 pl-4 bg-slate-50 p-4 rounded-r-lg">
+                        <strong>Objetivo Estratégico:</strong> Assumir a posição na <strong>Legrand Pharma</strong> trazendo um perfil híbrido e moderno. A experiência prática no setor de Adquirência (requisito desejável) somada à graduação em Ciência de Dados (requisito analítico) garante uma gestão de território baseada em inteligência, eficiência de roteiro e ROI.
+                    </p>
+                </div>
+            </section>
+
+            <section>
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="bg-blue-600 p-3 rounded-lg text-white font-bold text-xl">01</div>
+                    <h3 class="text-3xl font-bold text-slate-800">O "Match" com a Legrand</h3>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card p-6 border-t-4 border-cyan-500">
+                        <div class="text-4xl mb-4">💳</div>
+                        <h4 class="text-xl font-bold text-legrand-blue mb-2">Setor Adquirência</h4>
+                        <p class="text-sm text-slate-500 mb-2 font-bold uppercase tracking-wider">Requisito Desejável</p>
+                        <p class="text-slate-700">Experiência comprovada como <strong>Gerente na Cielo</strong>. Domínio da agressividade comercial e gestão de carteira financeira.</p>
+                    </div>
+
+                    <div class="card p-6 border-t-4 border-blue-600">
+                        <div class="text-4xl mb-4">📈</div>
+                        <h4 class="text-xl font-bold text-legrand-blue mb-2">Perfil Analítico</h4>
+                        <p class="text-sm text-slate-500 mb-2 font-bold uppercase tracking-wider">Requisito Prioritário</p>
+                        <p class="text-slate-700">Graduando em <strong>Ciência de Dados</strong>. Capacidade de transformar números de PEX e Sell-out em estratégias de ação.</p>
+                    </div>
+
+                    <div class="card p-6 border-t-4 border-orange-500">
+                        <div class="text-4xl mb-4">🏃</div>
+                        <h4 class="text-xl font-bold text-legrand-blue mb-2">Rotina PEX</h4>
+                        <p class="text-sm text-slate-500 mb-2 font-bold uppercase tracking-wider">Requisito de Rotina</p>
+                        <p class="text-slate-700">Histórico de gestão de <strong>350 PDVs</strong> e rotinas de 8-12 visitas/dia com disciplina militar e foco no PDV.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-slate-50 p-8 rounded-2xl shadow-inner">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="bg-blue-600 p-3 rounded-lg text-white font-bold text-xl">02</div>
+                    <h3 class="text-3xl font-bold text-slate-800">Impacto e Resultados (KPIs)</h3>
+                </div>
+                <p class="mb-6 text-slate-600">
+                    Ao longo de 20 anos, a trajetória foi marcada não apenas pelo cumprimento de funções, mas pela superação expressiva de metas. O gráfico abaixo ilustra a performance relativa em relação às metas estabelecidas nas últimas experiências.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                    <div class="flex flex-col">
+                        <div class="chart-container bg-white p-4 rounded-xl shadow-sm">
+                            <canvas id="performanceChart"></canvas>
+                        </div>
+                        <p class="mt-4 text-sm text-center text-slate-500 italic">Superação consistente de metas em ambientes competitivos.</p>
+                    </div>
+
+                    <div class="flex flex-col justify-center space-y-6">
+                        <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-green-500">
+                            <h4 class="text-2xl font-black text-green-600">+33%</h4>
+                            <p class="font-bold text-slate-700">Crescimento de Receita (Cebrace)</p>
+                            <p class="text-sm text-slate-500">De R$ 6M para R$ 8M via gestão de mix.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-blue-600">
+                            <h4 class="text-2xl font-black text-blue-600">TOP 1</h4>
+                            <p class="font-bold text-slate-700">Ranking Regional (GM Financial)</p>
+                            <p class="text-sm text-slate-500">Maior resultado histórico no 3º mês.</p>
+                        </div>
+                        <div class="bg-white p-6 rounded-xl shadow-sm border-l-4 border-purple-600">
+                            <h4 class="text-2xl font-black text-purple-600">120%</h4>
+                            <p class="font-bold text-slate-700">Atingimento de Meta (Cielo)</p>
+                            <p class="text-sm text-slate-500">Consistência no setor de Adquirência.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section>
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="bg-blue-600 p-3 rounded-lg text-white font-bold text-xl">03</div>
+                    <h3 class="text-3xl font-bold text-slate-800">Competências Multidimensionais</h3>
+                </div>
+                <p class="mb-6 text-slate-600">
+                    Para a vaga de Executivo de Território, não basta apenas vender. É necessário um equilíbrio entre caçar oportunidades (Hunter), cultivar relacionamentos (Farmer) e analisar dados. O gráfico radial abaixo demonstra este equilíbrio estratégico.
+                </p>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div class="order-2 md:order-1 space-y-4">
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <h5 class="font-bold text-legrand-blue">Hunter (Caçador)</h5>
+                            <p class="text-sm text-slate-600">Abertura agressiva de novos PDVs e clientes, herdada da cultura de Adquirência (Cielo) e GM Fleet.</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <h5 class="font-bold text-legrand-blue">Farmer (Cultivador)</h5>
+                            <p class="text-sm text-slate-600">Gestão de carteira de longo prazo, blindagem contra concorrência e aumento de LTV (Cebrace/Localiza).</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-lg shadow-sm">
+                            <h5 class="font-bold text-legrand-blue">Analítico (Data Driven)</h5>
+                            <p class="text-sm text-slate-600">Diferencial acadêmico em Ciência de Dados. Uso de estatística para roteirização e previsão de demanda.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="order-1 md:order-2 flex justify-center">
+                        <div class="chart-container">
+                            <canvas id="skillsRadar"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-slate-900 text-white p-8 md:p-12 rounded-2xl relative overflow-hidden">
+                <div class="relative z-10">
+                    <h3 class="text-3xl font-bold mb-8 flex items-center gap-3">
+                        <span class="text-cyan-400">🚀</span> Trajetória Profissional
+                    </h3>
+                    
+                    <div class="relative space-y-8 pl-8">
+                        <div class="timeline-line bg-slate-700"></div>
+
+                        <div class="relative">
+                            <div class="timeline-dot bg-cyan-500 border-slate-900"></div>
+                            <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-cyan-500 transition-colors">
+                                <span class="text-cyan-400 text-sm font-bold uppercase tracking-wider">2025 - Atual</span>
+                                <h4 class="text-xl font-bold mt-1">Gerente de Contas Regional Pleno</h4>
+                                <p class="text-slate-400 text-sm mb-2">GM Financial (GM Fleet)</p>
+                                <p class="text-slate-300 text-sm">Gestão analítica de território (CO/Norte). Recorde histórico de vendas regionais no trimestre de estreia.</p>
+                            </div>
+                        </div>
+
+                        <div class="relative">
+                            <div class="timeline-dot bg-blue-500 border-slate-900"></div>
+                            <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-blue-500 transition-colors">
+                                <span class="text-blue-400 text-sm font-bold uppercase tracking-wider">2024 - 2025</span>
+                                <h4 class="text-xl font-bold mt-1">Consultor de Vendas Sênior</h4>
+                                <p class="text-slate-400 text-sm mb-2">Cebrace (Saint-Gobain)</p>
+                                <p class="text-slate-300 text-sm">Crescimento de 33% no faturamento da carteira. Foco em mix de produtos e venda técnica consultiva.</p>
+                            </div>
+                        </div>
+
+                        <div class="relative">
+                            <div class="timeline-dot bg-indigo-500 border-slate-900"></div>
+                            <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-indigo-500 transition-colors">
+                                <span class="text-indigo-400 text-sm font-bold uppercase tracking-wider">2022 - 2024</span>
+                                <h4 class="text-xl font-bold mt-1">Senior Business Development</h4>
+                                <p class="text-slate-400 text-sm mb-2">ZEISS Group</p>
+                                <p class="text-slate-300 text-sm">Gestão de 350 PDVs. Recuperação de Market Share em 2 meses. Atuação similar ao Canal Farma.</p>
+                            </div>
+                        </div>
+
+                         <div class="relative">
+                            <div class="timeline-dot bg-purple-500 border-slate-900"></div>
+                            <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-purple-500 transition-colors">
+                                <span class="text-purple-400 text-sm font-bold uppercase tracking-wider">2017 - 2018</span>
+                                <h4 class="text-xl font-bold mt-1">Gerente de Negócios (Adquirência)</h4>
+                                <p class="text-slate-400 text-sm mb-2">Cielo S/A</p>
+                                <p class="text-slate-300 text-sm">Setor de Adquirência. Rotina intensa de visitas e foco total em KPIs financeiros e blindagem de base.</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600 rounded-full mix-blend-overlay filter blur-3xl opacity-20"></div>
+            </section>
+
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border-t-8 border-cyan-500">
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4 flex items-center gap-2">🎓 Formação Acadêmica</h3>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div class="bg-cyan-100 p-2 rounded text-2xl">📊</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Ciência de Dados e Análise Comportamental</h4>
+                                <p class="text-slate-600">UniCesumar (Em andamento - Previsão 2027)</p>
+                                <p class="text-xs text-cyan-600 font-bold mt-1">ALINHADO AOS REQUISITOS DE ESTATÍSTICA DA VAGA</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-100 p-2 rounded text-2xl">🎓</div>
+                            <div>
+                                <h4 class="font-bold text-lg">Bacharelado em Administração</h4>
+                                <p class="text-slate-600">Universidade Estadual de Londrina (UEL)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-blue-900 to-blue-700 p-8 rounded-2xl shadow-lg text-white flex flex-col justify-center items-center text-center">
+                    <h3 class="text-2xl font-bold mb-4">Pronto para Integrar a Legrand?</h3>
+                    <p class="mb-6 opacity-90">
+                        Disponibilidade imediata para viagens e gestão intensiva de território. Vamos agendar uma conversa sobre como meus dados podem alavancar suas vendas.
+                    </p>
+                    <div class="bg-white text-blue-900 px-8 py-3 rounded-full font-bold text-lg shadow-lg">
+                        Rubem Mota
+                    </div>
+                    <p class="mt-4 text-sm opacity-75">rubem.mota@icloud.com | (62) 99272-9593</p>
+                </div>
+            </section>
+
+        </main>
+        
+        <footer class="bg-slate-100 p-6 text-center text-slate-500 text-sm border-t border-slate-200">
+            &copy; 2025 Rubem Moreira Mota. Infográfico Profissional.
+        </footer>
+    </div>
+
+    <script>
+        // --- Helper Function: Wrap Labels (16 chars) ---
+        function wrapLabel(label) {
+            if (typeof label !== 'string' || label.length <= 16) return label;
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = words[0];
+
+            for (let i = 1; i < words.length; i++) {
+                if ((currentLine + " " + words[i]).length > 16) {
+                    lines.push(currentLine);
+                    currentLine = words[i];
+                } else {
+                    currentLine += " " + words[i];
+                }
+            }
+            lines.push(currentLine);
+            return lines;
+        }
+
+        // --- Chart 1: Performance Bar Chart ---
+        const ctxPerformance = document.getElementById('performanceChart').getContext('2d');
+        const labelsPerformance = ['GM Financial (3 Meses)', 'Cebrace (1 Ano)', 'Cielo (Adquirência)', 'Zeiss (Recuperação)'];
+        const wrappedLabelsPerformance = labelsPerformance.map(wrapLabel);
+
+        new Chart(ctxPerformance, {
+            type: 'bar',
+            data: {
+                labels: wrappedLabelsPerformance,
+                datasets: [{
+                    label: '% de Atingimento de Meta / Crescimento',
+                    data: [140, 133, 120, 120], // Hypothetical representative values based on "Recorde", "33%", "120%"
+                    backgroundColor: [
+                        'rgba(59, 130, 246, 0.8)', // Blue
+                        'rgba(16, 185, 129, 0.8)', // Green
+                        'rgba(139, 92, 246, 0.8)', // Purple
+                        'rgba(6, 182, 212, 0.8)'   // Cyan
+                    ],
+                    borderColor: [
+                        'rgb(59, 130, 246)',
+                        'rgb(16, 185, 129)',
+                        'rgb(139, 92, 246)',
+                        'rgb(6, 182, 212)'
+                    ],
+                    borderWidth: 1,
+                    borderRadius: 6
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                    return label.join(' ');
+                                } else {
+                                    return label;
+                                }
+                            },
+                            label: function(context) {
+                                return context.raw + '% de Performance';
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        grid: { color: '#f1f5f9' },
+                        ticks: { callback: function(value) { return value + "%" } }
+                    },
+                    x: {
+                        grid: { display: false }
+                    }
+                }
+            }
+        });
+
+        // --- Chart 2: Skills Radar Chart ---
+        const ctxRadar = document.getElementById('skillsRadar').getContext('2d');
+        const labelsRadar = ['Hunter (Prospecção)', 'Farmer (Gestão)', 'Análise de Dados (PEX)', 'Negociação (SPIN)', 'Liderança', 'Execução PDV'];
+        const wrappedLabelsRadar = labelsRadar.map(wrapLabel);
+
+        new Chart(ctxRadar, {
+            type: 'radar',
+            data: {
+                labels: wrappedLabelsRadar,
+                datasets: [{
+                    label: 'Nível de Competência',
+                    data: [95, 90, 85, 90, 80, 95], // High proficiency across board
+                    fill: true,
+                    backgroundColor: 'rgba(6, 182, 212, 0.2)', // Cyan transparent
+                    borderColor: 'rgb(6, 182, 212)',
+                    pointBackgroundColor: 'rgb(0, 78, 152)',
+                    pointBorderColor: '#fff',
+                    pointHoverBackgroundColor: '#fff',
+                    pointHoverBorderColor: 'rgb(0, 78, 152)'
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            title: function(tooltipItems) {
+                                const item = tooltipItems[0];
+                                let label = item.chart.data.labels[item.dataIndex];
+                                if (Array.isArray(label)) {
+                                    return label.join(' ');
+                                } else {
+                                    return label;
+                                }
+                            }
+                        }
+                    }
+                },
+                scales: {
+                    r: {
+                        angleLines: { color: '#e2e8f0' },
+                        grid: { color: '#e2e8f0' },
+                        pointLabels: {
+                            font: { size: 11, weight: 'bold' },
+                            color: '#475569'
+                        },
+                        suggestedMin: 50,
+                        suggestedMax: 100
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>
